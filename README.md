@@ -1,3 +1,3 @@
-# Project Name
+# Build AI Agents with GitHub Copilot Setup
 
-A new project initialized by repo-init.
+Pre-class installation and environment verification for the Build AI Agents with GitHub Copilot course.
