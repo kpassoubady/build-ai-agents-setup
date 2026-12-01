@@ -60,15 +60,17 @@ winget install --id Microsoft.VisualStudioCode -e
 
 Close PowerShell and open a new window so `code` is on your `PATH`.
 
-## Step 7: Install the Java Extension Pack
+## Step 7: Install the Java Extension Pack and GitHub Copilot Extensions
 
-VS Code 1.116 and later includes GitHub Copilot, so you do not install a Copilot extension. Check your version with `code --version`. If it is older than 1.116, update VS Code (**Help > Check for Updates**).
+Check your VS Code version with `code --version`. It must be 1.116 or later. If it is older, update VS Code (**Help > Check for Updates**).
 
 ```powershell
 code --install-extension vscjava.vscode-java-pack
+code --install-extension github.copilot
+code --install-extension github.copilot-chat
 ```
 
-Alternatively, install **Extension Pack for Java** from the Extensions view (`Ctrl+Shift+X`).
+Alternatively, install **Extension Pack for Java**, **GitHub Copilot**, and **GitHub Copilot Chat** from the Extensions view (`Ctrl+Shift+X`).
 
 ## Step 8: Sign In to GitHub Copilot
 
@@ -95,7 +97,7 @@ echo $env:JAVA_HOME
 | `mvn -version` | Shows Maven 3.9 or later and `Java version: 21.x.x` |
 | `git --version` | Prints a Git version |
 | `code --version` | First line is `1.116` or later |
-| `code --list-extensions` | Lists `vscjava.vscode-java-pack` |
+| `code --list-extensions` | Lists `vscjava.vscode-java-pack`, `github.copilot`, and `github.copilot-chat` |
 | `echo $env:JAVA_HOME` | Prints the JDK 21 folder |
 
 The Java version in `java -version` and in `mvn -version` must both be 21. If they differ, repeat Step 4.

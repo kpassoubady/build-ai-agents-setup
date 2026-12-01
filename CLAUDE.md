@@ -6,7 +6,7 @@ Standalone pre-class setup repository for the 2-day course Build AI Agents with 
 
 - **Language/Runtime:** Java 21 (JDK 21 exactly, pinned by the client)
 - **Build and test:** Apache Maven 3.9 or later running on JDK 21, JUnit 5.11.4, maven-surefire-plugin 3.5.2
-- **Editor:** VS Code 1.116 or later (GitHub Copilot is built in) with the Extension Pack for Java
+- **Editor:** VS Code 1.116 or later with the Extension Pack for Java, GitHub Copilot (`github.copilot`), and GitHub Copilot Chat (`github.copilot-chat`)
 - **Accounts:** GitHub account on a paid Copilot plan or the Student plan, Microsoft Copilot access (Outlook and Teams)
 - **Docs tooling:** Markdown, linted with `.markdownlint.json`
 
@@ -38,7 +38,7 @@ cd quickstart-project && mvn -q test
 markdownlint "**/*.md"
 ```
 
-`verify.sh` and `verify.ps1` check JDK 21, Maven 3.9 or later on Java 21, Git, VS Code 1.116 or later, the Extension Pack for Java, and a JUnit 5 build. Copilot sign-in, plan, and Microsoft Copilot access are manual checks listed in the output. Keep the install guides and both scripts covering the same dependency set and versions.
+`verify.sh` and `verify.ps1` check JDK 21, Maven 3.9 or later on Java 21, Git, VS Code 1.116 or later, the Extension Pack for Java, the GitHub Copilot and GitHub Copilot Chat extensions, and a JUnit 5 build. Copilot sign-in, plan, and Microsoft Copilot access are manual checks listed in the output. Keep the install guides and both scripts covering the same dependency set and versions.
 
 ## Conventions
 

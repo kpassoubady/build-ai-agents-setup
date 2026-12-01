@@ -10,10 +10,8 @@ $ErrorActionPreference = 'Continue'
 
 $RequiredJava = 21
 $MinMaven = [version]'3.9'
-# GitHub Copilot is built into VS Code 1.116 and later. Older versions need the two Copilot extensions.
 $MinCodeMinor = 116
-$RequiredExtensions = @('vscjava.vscode-java-pack')
-$LegacyCopilotExtensions = @('github.copilot', 'github.copilot-chat')
+$RequiredExtensions = @('vscjava.vscode-java-pack', 'github.copilot', 'github.copilot-chat')
 $script:Failures = 0
 
 function Pass($msg) { Write-Host "  [PASS] $msg" }
@@ -56,8 +54,8 @@ if (Has 'code') {
     $codeVersion = (Run code @('--version')) | Select-Object -First 1
     Pass "code: $codeVersion"
     $cv = [version]($codeVersion -replace '[^\d.]', '')
-    if ($cv.Major -eq 1 -and $cv.Minor -ge $MinCodeMinor) { Pass "VS Code $codeVersion includes GitHub Copilot (no separate extension needed)" }
-    else { Write-Host "  VS Code is older than 1.$MinCodeMinor, so the Copilot extensions are required"; $RequiredExtensions += $LegacyCopilotExtensions }
+    if ($cv.Major -eq 1 -and $cv.Minor -ge $MinCodeMinor) { Pass "VS Code $codeVersion is 1.$MinCodeMinor or later" }
+    else { Fail "VS Code $codeVersion is older than 1.$MinCodeMinor (update VS Code)" }
     $installed = (Run code @('--list-extensions')) | ForEach-Object { $_.ToLower() }
     foreach ($ext in $RequiredExtensions) {
         if ($installed -contains $ext) { Pass "extension $ext" }

@@ -13,10 +13,8 @@ set -u
 REQUIRED_JAVA=21
 MIN_MAVEN_MAJOR=3
 MIN_MAVEN_MINOR=9
-# GitHub Copilot is built into VS Code 1.116 and later. Older versions need the two Copilot extensions.
 MIN_CODE_MINOR=116
-REQUIRED_EXTENSIONS="vscjava.vscode-java-pack"
-LEGACY_COPILOT_EXTENSIONS="github.copilot github.copilot-chat"
+REQUIRED_EXTENSIONS="vscjava.vscode-java-pack github.copilot github.copilot-chat"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 FAILURES=0
@@ -81,10 +79,9 @@ if command -v code >/dev/null 2>&1; then
   pass "code: $code_ver"
   installed="$(code --list-extensions 2>/dev/null | tr 'A-Z' 'a-z')"
   if [ "$code_maj" = "1" ] && [ "${code_min:-0}" -ge "$MIN_CODE_MINOR" ] 2>/dev/null; then
-    pass "VS Code $code_ver includes GitHub Copilot (no separate extension needed)"
+    pass "VS Code $code_ver is 1.$MIN_CODE_MINOR or later"
   else
-    echo "  VS Code is older than 1.$MIN_CODE_MINOR, so the Copilot extensions are required"
-    REQUIRED_EXTENSIONS="$REQUIRED_EXTENSIONS $LEGACY_COPILOT_EXTENSIONS"
+    fail "VS Code $code_ver is older than 1.$MIN_CODE_MINOR (update VS Code)"
   fi
   for ext in $REQUIRED_EXTENSIONS; do
     if printf '%s\n' "$installed" | grep -qx "$ext"; then

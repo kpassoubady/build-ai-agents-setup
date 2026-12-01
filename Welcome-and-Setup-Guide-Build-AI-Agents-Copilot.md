@@ -17,8 +17,8 @@ Follow the [installation guide](https://github.com/kpassoubady/build-ai-agents-s
 | Language runtime | JDK 21 (Temurin recommended) |
 | Build tool | Apache Maven 3.9 or later, running on JDK 21 |
 | Version control | Git |
-| Editor | Visual Studio Code 1.116 or later (GitHub Copilot is built in) |
-| VS Code extension | Extension Pack for Java |
+| Editor | Visual Studio Code 1.116 or later |
+| VS Code extensions | Extension Pack for Java, GitHub Copilot, GitHub Copilot Chat |
 | Copilot access | GitHub account on a paid Copilot plan or the Student plan |
 | Microsoft Copilot | Work or school account with access to Outlook and Teams |
 
@@ -32,7 +32,7 @@ When the tools are installed, run the [verification quickstart](https://github.c
 - [ ] Install Apache Maven 3.9 or later
 - [ ] Install Git
 - [ ] Install Visual Studio Code 1.116 or later and the `code` command-line launcher
-- [ ] Install the Extension Pack for Java
+- [ ] Install the Extension Pack for Java, GitHub Copilot, and GitHub Copilot Chat
 - [ ] Sign in to VS Code with the GitHub account that holds your Copilot plan, and send one prompt in Copilot Chat
 - [ ] Confirm Microsoft Copilot appears in Outlook and Teams with your work or school account
 - [ ] Run `java -version` and `mvn -version`: both report Java 21

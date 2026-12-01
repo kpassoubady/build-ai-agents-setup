@@ -10,7 +10,7 @@ Run this check after you finish the [installation guide](../install/install.md).
 | `mvn` | Maven 3.9 or later, running on Java 21 |
 | `git` | Installed |
 | `code` | VS Code 1.116 or later, command-line launcher on the `PATH` (Copilot is built in) |
-| VS Code extension | `vscjava.vscode-java-pack` |
+| VS Code extensions | `vscjava.vscode-java-pack`, `github.copilot`, `github.copilot-chat` |
 | Build and test | A small Maven project in this folder compiles and its JUnit 5 tests pass |
 
 The script is safe to run. It installs nothing, changes no settings, needs no credentials, and writes only to the `target/` folder in this directory. The first run needs network access to Maven Central to download JUnit 5 and the Maven plugins, so allow a minute.
@@ -60,5 +60,5 @@ If you cannot complete a manual check before class, tell your instructor on the 
 | `maven runs on Java ..., not 21` | Set `JAVA_HOME` to JDK 21, open a new terminal, and rerun |
 | `code is not on the PATH` | In VS Code, run **Shell Command: Install 'code' command in PATH** (macOS), or reopen PowerShell after installing (Windows) |
 | `extension ... is not installed` | Install it from the Extensions view or with `code --install-extension <id>` |
-| `VS Code ... is older than 1.116` | Update VS Code, or install the GitHub Copilot and GitHub Copilot Chat extensions |
+| `VS Code ... is older than 1.116` | Update VS Code to 1.116 or later |
 | `mvn -q test failed` with download errors | Check your proxy or VPN and confirm `https://repo.maven.apache.org/maven2/` opens in a browser |
