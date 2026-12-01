@@ -52,7 +52,7 @@ The course uses one shared, non-sensitive Java 21 sample repository built with M
 
 ### Welcome, Course Intro and Setup
 
-**Concept & Demo:** Introduce the instructor, the two-day arc, and the sample repository. Participants confirm JDK 21, Maven, VS Code, Copilot sign-in, and Microsoft Copilot access by building the sample project and sending one prompt in Copilot Chat. The instructor clears setup failures before Topic 1 begins.
+**Concept & Demo:** Introduce the instructor, the two-day arc, and the sample repository. Participants confirm JDK 21, Maven, VS Code, Copilot sign-in, and Microsoft Copilot access by building the sample project and sending one prompt in Copilot Chat. The instructor clears setup failures before Session 1 begins.
 
 ### 1. From Assistive AI to Agentic Development
 
@@ -88,7 +88,7 @@ Outcome: a delegation record and an instruction file that measurably changed age
 
 ### Day 1 Session Breakdown Table
 
-| Topic | Duration |
+| Session | Duration |
 | :--- | ---: |
 | Welcome, Course Intro & Setup | 20 min |
 | 1. From Assistive AI to Agentic Development (Concept & Demo) | 30 min |
@@ -144,11 +144,11 @@ Outcome: a verification log, a working workflow file, and a governance matrix wi
 
 **Concept & Demo:** Combine Copilot in VS Code, repository instructions, custom agents, CI evidence, and Microsoft Copilot outputs in one workflow. Extend the tool-selection decision table to cover custom agents and Microsoft Copilot. Demonstrate two decision points: where a second tool improves the result, and where manual work is faster and safer.
 
-**Breakout Lab 10.1: Agentic Delivery Capstone:** Participants receive a fresh Java repository, a communication brief, and a feature request. They write an agent-ready issue, decide which context updates belong in `AGENTS.md` or `.github/copilot-instructions.md`, run one bounded change in agent mode with an approved plan, and apply the verification and CI gates from Topic 8 to the result. Outcome: a delivery packet with the issue, context decision, evidence, and merge recommendation.
+**Breakout Lab 10.1: Agentic Delivery Capstone:** Participants receive a fresh Java repository, a communication brief, and a feature request. They write an agent-ready issue, decide which context updates belong in `AGENTS.md` or `.github/copilot-instructions.md`, run one bounded change in agent mode with an approved plan, and apply the verification and CI gates from Session 8 to the result. Outcome: a delivery packet with the issue, context decision, evidence, and merge recommendation.
 
 ### Day 2 Session Breakdown Table
 
-| Topic | Duration |
+| Session | Duration |
 | :--- | ---: |
 | Recap and Questions on Day 1 | 20 min |
 | 6. Creating Specialized Custom Agents in VS Code (Concept & Demo) | 30 min |
