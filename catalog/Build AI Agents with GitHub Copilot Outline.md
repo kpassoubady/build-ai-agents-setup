@@ -56,7 +56,7 @@ The course uses one shared, non-sensitive Java 21 sample repository built with M
 
 ### 1. From Assistive AI to Agentic Development
 
-**Concept & Demo:** Compare completion, chat, edit mode, and agent mode using the Agent Mode versus Edit Mode decision table from the Copilot advanced materials. Run one bounded multi-step Java change in agent mode and review the plan and diff step by step. Name the three delegation types (agent-only, human-only, collaborative) and the verification each one requires.
+**Concept & Demo:** Compare inline suggestions, inline chat, Ask, Plan, and agent mode with a mode ladder adapted from the Agent Mode versus Edit Mode decision table in the Copilot advanced materials. Edit mode is deprecated in VS Code 1.126 (it remains only for users whose organization disables agent mode by policy), so it appears as a note for learners who meet older material. Run one bounded multi-step Java change in agent mode and review the plan and diff step by step. Name the three delegation types (agent-only, human-only, collaborative) and the verification each one requires.
 
 ### 2. Agent-Ready Repositories with Copilot Instructions
 
@@ -70,7 +70,7 @@ Outcome: a delegation record and an instruction file that measurably changed age
 
 ### 3. Durable Context and Guardrails with AGENTS.md
 
-**Concept & Demo:** Explain why chat prompts and issue text are not durable context, and where `AGENTS.md` sits relative to `.github/copilot-instructions.md`. Build an `AGENTS.md` for the sample repository with layout, build and test commands, boundaries, and verification steps. Ask Copilot to explain its workflow to confirm the file was loaded. Show that Copilot combines both files without ranking them, so contradictions must be deleted.
+**Concept & Demo:** Explain why chat prompts and issue text are not durable context, and where `AGENTS.md` sits relative to `.github/copilot-instructions.md`. Build an `AGENTS.md` for the sample repository with layout, build and test commands, boundaries, and verification steps. Confirm the file was discovered in the Customizations editor (Chat: Open Customizations) and in the response's References section, then ask Copilot to plan a supplied task and check that the plan uses the build command. These checks show discovery and behavior, not guaranteed compliance. Show that Copilot combines both files without ranking them, so contradictions must be deleted.
 
 **Breakout Lab 3.1: Context Contract:** Participants start with a standalone repository brief and a broken `AGENTS.md` that contains a transient task, a contradiction with the instructions file, and a missing build command. They write a corrected `AGENTS.md`, delete the transient and contradictory lines, and verify it by asking Copilot to plan a supplied task and checking that the plan uses the correct build command. Outcome: a context contract under one page.
 
@@ -152,20 +152,20 @@ Outcome: a verification log, a working workflow file, and a governance matrix wi
 | :--- | ---: |
 | Recap and Questions on Day 1 | 20 min |
 | 6. Creating Specialized Custom Agents in VS Code (Concept & Demo) | 30 min |
-| 7. Coordinating Custom Agents without Losing Control (Concept & Demo) | 30 min |
+| 7. Coordinating Custom Agents without Losing Control (Concept & Demo) | 40 min |
 | Labs 6.1 and 7.1: Specialist Teammate and Controlled Agent Handoff | 40 min |
 | Morning Break | 15 min |
 | Kahoot Quiz 3 | 15 min |
-| 8. Verification and Governance for Agent Changes (Concept & Demo) | 30 min |
+| 8. Verification and Governance for Agent Changes (Concept & Demo) | 40 min |
 | Lab 8.1: Evidence Before Confidence and Governance Gate Design | 60 min |
-| Lunch | 60 min |
+| Lunch | 45 min |
 | 9. Microsoft Copilot for Developer Communication Workflows (Concept & Demo) | 30 min |
 | Lab 9.1: Communication-to-Context Pipeline | 30 min |
 | Afternoon Break | 15 min |
 | Kahoot Quiz 4 | 15 min |
 | 10. Governed Cross-Tool Agentic Workflow (Concept & Demo) | 30 min |
 | Lab 10.1: Agentic Delivery Capstone | 40 min |
-| Wrap up and Q & A | 20 min |
+| Wrap up and Q & A | 15 min |
 | **Total** | **8 hours** |
 
 ## Teaching Philosophy
